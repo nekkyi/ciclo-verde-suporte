@@ -1,0 +1,12 @@
+objetivo do trabalho: O objetivo do trabalho é apresentar, através de uma revisão narrativa, os modelos e metodologias de coleta seletiva de resíduos sólidos urbanos de acordo com a legislação brasileira, seus tipos, estratégias de implantação e indicadores.
+metodologia do trabalho: Foi realizado um levantamento bibliográfico nas plataformas Capes e SciELO para identificar artigos sobre coleta seletiva.
+metodologias de coleta seletiva: As principais metodologias incluem a **separação em centrais de triagem** (para coleta simples ou diferenciada, separando recicláveis, não recicláveis e compostáveis) e a **segregação total na fonte** (coleta multisseletiva, onde a separação é feita na origem pelo gerador, usando cores definidas pela Resolução CONAMA 275/2001).
+modelos de coleta seletiva: Os modelos de coleta seletiva podem ser divididos em **coleta porta a porta**, **coleta em postos de entrega voluntária** e **coleta por trabalhadores autônomos**.
+etapas de implantação da coleta: As etapas usuais de implantação da coleta seletiva são: **diagnóstico**, **planejamento**, **implantação**, **operação** e **monitoramento**.
+problema do lixo: O acúmulo de lixo é um problema exclusivo da sociedade humana. Diferente do ciclo natural, a grande quantidade e variedade de lixo produzida não é absorvida rapidamente, causando poluição do solo, água e ar.
+origem do aumento de resíduos: O aumento da produção de resíduos sólidos urbanos foi acentuado a partir da Revolução Industrial, devido ao aumento da produção industrial e do consumo.
+evolução da gestão de resíduos em países desenvolvidos: A política de gestão de resíduos passou por três fases:
+1.  **Até os anos 70:** Foco apenas na disposição dos resíduos no final da cadeia produtiva.
+2.  **A partir dos anos 70:** Recuperação e reciclagem se tornaram metas prioritárias.
+3.  **A partir dos anos 80:** Prioridade na redução de resíduos desde o início do processo produtivo.
+legislação no Brasil: O Brasil teve um processo mais lento, com as primeiras legislações surgindo no final dos anos 70. A **Política Nacional de Resíduos Sólidos (PNRS)** foi promulgada em 2010.

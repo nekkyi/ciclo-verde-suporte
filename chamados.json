@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "user": "Usuário",
+    "message": "o que é sustentabilidade?",
+    "response": null,
+    "status": "Aberto",
+    "createdAt": "2025-09-13T20:44:49.508Z"
+  },
+  {
+    "id": 2,
+    "user": "Usuário",
+    "message": "sustentabilidade?",
+    "response": null,
+    "status": "Aberto",
+    "createdAt": "2025-09-13T20:45:05.091Z"
+  }
+]
